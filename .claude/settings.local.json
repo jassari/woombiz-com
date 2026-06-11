@@ -1,0 +1,8 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(identify /Data/jd/woombiz/website/images/logo.png)",
+      "Bash(node gen.js)"
+    ]
+  }
+}
